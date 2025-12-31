@@ -1,0 +1,12 @@
+spring:
+  application:
+   name: SPRING_BASIC
+  security:
+    name: Ahish
+    password: ADADAD
+  datasource:
+   url: jdbc:h2:mem:Ahish
+server:
+     port: 8081
+
+
