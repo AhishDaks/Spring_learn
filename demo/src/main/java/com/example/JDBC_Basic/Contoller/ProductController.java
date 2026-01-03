@@ -22,8 +22,19 @@ public class ProductController {
         return  ser.getProducts();
     }
 
+    @PostMapping("/postproduct")
+    public void postProduct(@RequestBody ProductClass p){
+        ser.postProduct(p);
+    }
+
     @PostMapping("/postproducts")
-    public void postProducts(@RequestBody ProductClass p){
+    public void postMultipleproducts(@RequestBody List<ProductClass> p){
         ser.postProducts(p);
     }
+
+    @PutMapping("/editproducts/{id}")
+    public void editProductWithId(@PathVariable int id,@RequestBody ProductClass body) throws Exception{
+        ser.editProductWithId(id,body);
+    }
+
 }
